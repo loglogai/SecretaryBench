@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# Harbor job outputs (transcripts, rewards)
+jobs/
+# never commit credentials
+.env
+*.env
+# extra task sets generated with --out, e.g. longer sequences for a sweep
+tasks-*/
+# files written at run time, e.g. the patched Codex model catalog
+.cache/
