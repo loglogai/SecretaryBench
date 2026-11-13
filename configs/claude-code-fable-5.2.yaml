@@ -1,0 +1,33 @@
+# Fable 5.2 in Claude Code, its native harness, with code execution off.
+#
+# "Off" means every built-in tool is removed, Bash included. The only tools the
+# model can ever have are `tick` (a no-op) and `draw` (returns the next number
+# of a fixed sequence), served over MCP from inside the task container. Each
+# task offers only the ones it uses: emit-* none, call-* `tick`, algo* both.
+#
+# Run with: MODEL=fable-5.2 scripts/run-claude-code.sh
+
+jobs_dir: jobs
+n_attempts: 1
+n_concurrent_trials: 2
+
+environment:
+  type: apple-container
+
+agents:
+  - name: claude-code
+    model_name: anthropic/claude-fable-5-2
+    kwargs:
+      version: "2.1.322" # pin the harness; the tool list below is from this version
+      permission_mode: dontAsk
+      allowed_tools: "mcp__bench__tick,mcp__bench__draw"
+      disallowed_tools: "Bash,Task,Agent,CronCreate,CronDelete,CronList,DesignSync,Edit,EnterWorktree,ExitWorktree,ListAgents,Monitor,NotebookEdit,PushNotification,Read,RemoteTrigger,ReportFindings,ScheduleWakeup,SendMessage,Skill,TaskStop,ToolSearch,WebFetch,WebSearch,Workflow,Write,Glob,Grep,TodoWrite"
+      # The only level run so far. Claude Code's own default for Fable 5.2 has
+      # not been checked, so name the effort on every run.
+      reasoning_effort: xhigh
+      # No max_budget_usd: with it Claude Code adds a "USD budget: $x/$y
+      # remaining" reminder to every turn, which the model then reads. Runaway
+      # runs are bounded by each task's agent timeout instead.
+
+datasets:
+  - path: tasks

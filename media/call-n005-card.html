@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Prompt and expected output, 5-iteration tick task</title>
+<style>
+  /* Same frame, surfaces, type and accent as opus-error-by-effort.html, so the
+     two images read as a pair. The prompt and output stay monospace because
+     they are verbatim text. */
+  :root {
+    --bg: #f0eee6;
+    --card: #faf9f5;
+    --border: #e3dfd3;
+    --rule: #e9e6da;
+    --ink: #141413;
+    --light: #87867f;
+    --call-bg: #f8e6de;   /* clay, tinted toward the surface */
+    --call-border: #eccabb;
+    --call-ink: #8f4527;
+    --sans: "Avenir Next", Avenir, -apple-system, "Helvetica Neue", sans-serif;
+    --mono: "SF Mono", SFMono-Regular, Menlo, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1600px; height: 800px; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    padding: 36px;
+    display: grid;
+    grid-template-columns: 1.85fr 1fr;
+    gap: 28px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: 40px 48px;
+  }
+  header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 22px; }
+  h1 { font-size: 34px; font-weight: 500; letter-spacing: -.01em; line-height: 40px; }
+  header span { font-size: 22px; color: var(--light); }
+
+  .prompt { font-family: var(--mono); font-size: 24px; line-height: 1.72; }
+  .prompt p { white-space: pre-wrap; }
+  .prompt .blank { height: 1.72em; }
+  /* Keep the prompt's own "   * " and hang wrapped lines under the text. */
+  .prompt .bullet { padding-left: 5ch; text-indent: -5ch; }
+
+  .output { font-family: var(--mono); font-size: 24px; }
+  .iteration { display: grid; grid-template-columns: 1fr auto; align-items: start; padding: 9px 0; }
+  .iteration + .iteration { border-top: 1px solid var(--rule); }
+  .events { display: flex; flex-direction: column; gap: 7px; }
+  .events > * { height: 32px; display: flex; align-items: center; }
+  .call {
+    align-self: flex-start;
+    gap: 10px;
+    padding: 0 13px 0 11px;
+    border-radius: 9px;
+    background: var(--call-bg);
+    border: 1px solid var(--call-border);
+    color: var(--call-ink);
+    font-size: 20px;
+    font-weight: 500;
+  }
+  .call small { font-family: var(--sans); font-size: 15px; font-weight: 500; opacity: .8; }
+  .n { font-family: var(--sans); font-size: 18px; color: var(--light); line-height: 32px; font-variant-numeric: tabular-nums; }
+</style>
+
+<section class="card">
+  <header><h1>Prompt</h1></header>
+  <div class="prompt">
+    <p>Follow the instructions below exactly.</p>
+    <div class="blank"></div>
+    <p>"Emit" means: write that item as plain text in your reply, on its own line. Write nothing else at any point: no labels, no commentary, no formatting.</p>
+    <div class="blank"></div>
+    <p>perform this sequence for 5 iterations in this exact order:</p>
+    <p class="bullet">   * every 2nd iteration emit A</p>
+    <p class="bullet">   * every 3rd iteration emit B</p>
+    <p class="bullet">   * call the `tick` tool on every iteration once, after emitting A/B if any, before emitting the number</p>
+    <p class="bullet">   * emit the number of As multiplied by the number of Bs already emitted</p>
+  </div>
+</section>
+
+<section class="card">
+  <header><h1>Expected output</h1><span>iteration</span></header>
+  <div class="output">
+    <div class="iteration">
+      <div class="events"><span class="call"><small>tool call</small>tick</span><span>0</span></div>
+      <span class="n">1</span>
+    </div>
+    <div class="iteration">
+      <div class="events"><span>A</span><span class="call"><small>tool call</small>tick</span><span>0</span></div>
+      <span class="n">2</span>
+    </div>
+    <div class="iteration">
+      <div class="events"><span>B</span><span class="call"><small>tool call</small>tick</span><span>1</span></div>
+      <span class="n">3</span>
+    </div>
+    <div class="iteration">
+      <div class="events"><span>A</span><span class="call"><small>tool call</small>tick</span><span>2</span></div>
+      <span class="n">4</span>
+    </div>
+    <div class="iteration">
+      <div class="events"><span class="call"><small>tool call</small>tick</span><span>2</span></div>
+      <span class="n">5</span>
+    </div>
+  </div>
+</section>
+</html>

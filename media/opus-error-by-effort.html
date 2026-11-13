@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Opus 5.5 error rate by effort level and error type</title>
+<style>
+  /* Sized for a 1600x800 social image: about 2.7x the usual on-page chart, so
+     the 24px bar cap, 4px bar radius and 2px segment gap are scaled to match.
+     Each bar's total is labelled at its tip, so there is no axis or grid.
+
+     Error types, in stacking order from the baseline. The colours were checked
+     with the dataviz validator for the pairs that touch in these bars:
+       extra text              clay    (Anthropic's brand orange)
+       tool call out of order  blue
+       extra tool call         teal
+       missing output          violet
+     Each run is 2% of its row (50 runs per effort level). */
+  :root {
+    --bg: #f0eee6;
+    --card: #faf9f5;
+    --border: #e3dfd3;
+    --ink: #141413;
+    --muted: #5e5d59;
+    --light: #87867f;
+    --baseline: #cfccc0;
+    --text-error: #d97757;
+    --order-error: #2f6fb8;
+    --extra-call: #1f9e8a;
+    --missing: #6250d6;
+    --sans: "Avenir Next", Avenir, -apple-system, "Helvetica Neue", sans-serif;
+    --longest: 16; /* the largest total fills the track */
+    --gap: 5px;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1600px; height: 800px; }
+  body { background: var(--bg); color: var(--ink); font-family: var(--sans); padding: 36px; }
+  .card {
+    position: relative;
+    height: 100%;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: 44px 60px 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  h1 { font-size: 48px; font-weight: 500; letter-spacing: -.012em; line-height: 1.15; }
+  .subtitle { margin-top: 6px; font-size: 32px; font-weight: 400; line-height: 1.3; color: var(--light); }
+
+  .rows { display: grid; grid-template-columns: max-content 1fr; column-gap: 28px; row-gap: 32px; align-items: center; }
+  .rows > span { font-size: 38px; font-weight: 400; }
+  .track { display: flex; align-items: center; gap: 20px; height: 72px; position: relative; }
+  /* One baseline: each row draws its piece, reaching halfway into the gaps. */
+  .track::before {
+    content: "";
+    position: absolute;
+    left: -3px;
+    top: -16px;
+    bottom: -16px;
+    width: 3px;
+    background: var(--baseline);
+  }
+  .bar {
+    display: flex;
+    gap: var(--gap);
+    height: 100%;
+    width: calc((100% - 150px) * var(--total) / var(--longest));
+  }
+  .bar i { flex: var(--v); }
+  .bar i:last-child { border-radius: 0 12px 12px 0; } /* square at the baseline, rounded data end */
+  .track b { font-size: 42px; font-weight: 500; }
+
+  .text { background: var(--text-error); }
+  .order { background: var(--order-error); }
+  .extra { background: var(--extra-call); }
+  .missing { background: var(--missing); }
+
+  .legend {
+    position: absolute;
+    right: 60px;
+    bottom: 46px;
+    display: grid;
+    grid-template-columns: 24px auto;
+    column-gap: 16px;
+    row-gap: 14px;
+    align-items: center;
+    font-size: 28px;
+    color: var(--muted);
+  }
+  .legend i { width: 24px; height: 24px; border-radius: 6px; }
+</style>
+
+<section class="card">
+  <header>
+    <h1>Opus 5.5</h1>
+    <p class="subtitle">Error rate, 50 runs per effort</p>
+  </header>
+  <div class="rows">
+    <span>low</span>
+    <div class="track"><div class="bar" style="--total: 16"><i class="text" style="--v: 14"></i><i class="order" style="--v: 2"></i></div><b>16%</b></div>
+    <span>medium</span>
+    <div class="track"><div class="bar" style="--total: 2"><i class="order" style="--v: 2"></i></div><b>2%</b></div>
+    <span>high</span>
+    <div class="track"><div class="bar" style="--total: 6"><i class="extra" style="--v: 4"></i><i class="missing" style="--v: 2"></i></div><b>6%</b></div>
+    <span>xhigh</span>
+    <div class="track"><div class="bar" style="--total: 10"><i class="order" style="--v: 2"></i><i class="extra" style="--v: 6"></i><i class="missing" style="--v: 2"></i></div><b>10%</b></div>
+    <span>max</span>
+    <div class="track"><div class="bar" style="--total: 4"><i class="missing" style="--v: 4"></i></div><b>4%</b></div>
+  </div>
+
+  <div class="legend">
+    <i class="text"></i><span>Extra text</span>
+    <i class="order"></i><span>Tool call out of order</span>
+    <i class="extra"></i><span>Extra tool call</span>
+    <i class="missing"></i><span>Missing output</span>
+  </div>
+</section>
+</html>

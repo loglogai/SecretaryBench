@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Error rate by model, effort level and error type</title>
+<style>
+  /* Same frame, type and colours as opus-error-by-effort.html, as four small
+     panels on ONE shared scale (48% fills a track), so bar lengths compare
+     across models. Each bar's total is labelled at its tip; zero rows say 0%.
+
+     Generated from the saved runs (50 per model and effort; each run is 2%).
+     Failures by type, in stacking order from the baseline:
+       Fable 5.2    low       0%  
+       Fable 5.2    medium    0%  
+       Fable 5.2    high      0%  
+       Fable 5.2    xhigh     0%  
+       Fable 5.2    max       0%  
+       Opus 5.5     low      16%  text 7, order 1
+       Opus 5.5     medium    2%  order 1
+       Opus 5.5     high      6%  extra 2, missing 1
+       Opus 5.5     xhigh    10%  order 1, extra 3, missing 1
+       Opus 5.5     max       4%  missing 2
+       GPT-6.1 Sol  low       0%  
+       GPT-6.1 Sol  medium    0%  
+       GPT-6.1 Sol  high      0%  
+       GPT-6.1 Sol  xhigh     4%  text 2
+       GPT-6.1 Sol  max       6%  text 3
+       GPT-6 Astra  low       6%  text 3
+       GPT-6 Astra  medium   20%  text 10
+       GPT-6 Astra  high     26%  text 13
+       GPT-6 Astra  xhigh    48%  text 24
+       GPT-6 Astra  max      34%  text 17 */
+  :root {
+    --bg: #f0eee6;
+    --card: #faf9f5;
+    --border: #e3dfd3;
+    --ink: #141413;
+    --muted: #5e5d59;
+    --light: #87867f;
+    --baseline: #cfccc0;
+    --text-error: #d97757;   /* clay, Anthropic's brand orange */
+    --order-error: #2f6fb8;
+    --extra-call: #1f9e8a;
+    --missing: #6250d6;
+    --sans: "Avenir Next", Avenir, -apple-system, "Helvetica Neue", sans-serif;
+    --longest: 48;
+    --label-reserve: 84px; /* room for the value label after the longest bar */
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1600px; height: 800px; }
+  body { background: var(--bg); color: var(--ink); font-family: var(--sans); padding: 36px; }
+  .card {
+    height: 100%;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: 36px 60px 34px;
+    display: flex;
+    flex-direction: column;
+  }
+  header { display: flex; align-items: baseline; gap: 20px; }
+  h1 { font-size: 44px; font-weight: 500; letter-spacing: -.012em; line-height: 1.15; }
+  header p { font-size: 28px; color: var(--light); }
+
+  .panels { flex: 1; display: grid; grid-template-columns: 1fr 1fr; column-gap: 68px; row-gap: 30px; margin-top: 22px; align-content: space-between; }
+  h2 { font-size: 31px; font-weight: 500; letter-spacing: -.008em; line-height: 38px; margin-bottom: 12px; }
+  h2 small { font-size: 22px; font-weight: 400; color: var(--light); margin-left: 8px; letter-spacing: 0; }
+
+  .rows { display: grid; grid-template-columns: 100px 1fr; column-gap: 18px; row-gap: 11px; align-items: center; }
+  .rows > span { font-size: 26px; line-height: 30px; }
+  .track { display: flex; align-items: center; gap: 12px; height: 30px; position: relative; }
+  /* One baseline per panel: each row draws its piece, reaching into the gaps. */
+  .track::before { content: ""; position: absolute; left: -2px; top: -6px; bottom: -6px; width: 2px; background: var(--baseline); }
+  .bar { display: flex; gap: 3px; height: 100%; width: calc((100% - var(--label-reserve)) * var(--total) / var(--longest)); }
+  .bar i { flex: var(--v); }
+  .bar i:last-child { border-radius: 0 6px 6px 0; } /* square at the baseline, rounded data end */
+  .track b { font-size: 28px; font-weight: 500; }
+
+  .text { background: var(--text-error); }
+  .order { background: var(--order-error); }
+  .extra { background: var(--extra-call); }
+  .missing { background: var(--missing); }
+
+  .legend { display: flex; justify-content: flex-end; align-items: center; gap: 36px; margin-top: 20px; font-size: 24px; line-height: 30px; color: var(--muted); }
+  .legend span { display: flex; align-items: center; gap: 12px; }
+  .legend i { width: 20px; height: 20px; border-radius: 5px; }
+</style>
+
+<section class="card">
+  <header><h1>Error rate by effort</h1><p>50 runs per model and effort</p></header>
+  <div class="panels">
+  <section class="panel">
+    <h2>Opus 5.5 <small>Claude Code</small></h2>
+    <div class="rows">
+      <span>low</span>
+      <div class="track"><div class="bar" style="--total: 16"><i class="text" style="--v: 14"></i><i class="order" style="--v: 2"></i></div><b>16%</b></div>
+      <span>medium</span>
+      <div class="track"><div class="bar" style="--total: 2"><i class="order" style="--v: 2"></i></div><b>2%</b></div>
+      <span>high</span>
+      <div class="track"><div class="bar" style="--total: 6"><i class="extra" style="--v: 4"></i><i class="missing" style="--v: 2"></i></div><b>6%</b></div>
+      <span>xhigh</span>
+      <div class="track"><div class="bar" style="--total: 10"><i class="order" style="--v: 2"></i><i class="extra" style="--v: 6"></i><i class="missing" style="--v: 2"></i></div><b>10%</b></div>
+      <span>max</span>
+      <div class="track"><div class="bar" style="--total: 4"><i class="missing" style="--v: 4"></i></div><b>4%</b></div>
+    </div>
+  </section>
+  <section class="panel">
+    <h2>Fable 5.2 <small>Claude Code</small></h2>
+    <div class="rows">
+      <span>low</span>
+      <div class="track"><div class="bar" style="--total: 0"></div><b>0%</b></div>
+      <span>medium</span>
+      <div class="track"><div class="bar" style="--total: 0"></div><b>0%</b></div>
+      <span>high</span>
+      <div class="track"><div class="bar" style="--total: 0"></div><b>0%</b></div>
+      <span>xhigh</span>
+      <div class="track"><div class="bar" style="--total: 0"></div><b>0%</b></div>
+      <span>max</span>
+      <div class="track"><div class="bar" style="--total: 0"></div><b>0%</b></div>
+    </div>
+  </section>
+  <section class="panel">
+    <h2>GPT-6.1 Sol <small>Codex, direct tool calls</small></h2>
+    <div class="rows">
+      <span>low</span>
+      <div class="track"><div class="bar" style="--total: 0"></div><b>0%</b></div>
+      <span>medium</span>
+      <div class="track"><div class="bar" style="--total: 0"></div><b>0%</b></div>
+      <span>high</span>
+      <div class="track"><div class="bar" style="--total: 0"></div><b>0%</b></div>
+      <span>xhigh</span>
+      <div class="track"><div class="bar" style="--total: 4"><i class="text" style="--v: 4"></i></div><b>4%</b></div>
+      <span>max</span>
+      <div class="track"><div class="bar" style="--total: 6"><i class="text" style="--v: 6"></i></div><b>6%</b></div>
+    </div>
+  </section>
+  <section class="panel">
+    <h2>GPT-6 Astra <small>Codex, direct tool calls</small></h2>
+    <div class="rows">
+      <span>low</span>
+      <div class="track"><div class="bar" style="--total: 6"><i class="text" style="--v: 6"></i></div><b>6%</b></div>
+      <span>medium</span>
+      <div class="track"><div class="bar" style="--total: 20"><i class="text" style="--v: 20"></i></div><b>20%</b></div>
+      <span>high</span>
+      <div class="track"><div class="bar" style="--total: 26"><i class="text" style="--v: 26"></i></div><b>26%</b></div>
+      <span>xhigh</span>
+      <div class="track"><div class="bar" style="--total: 48"><i class="text" style="--v: 48"></i></div><b>48%</b></div>
+      <span>max</span>
+      <div class="track"><div class="bar" style="--total: 34"><i class="text" style="--v: 34"></i></div><b>34%</b></div>
+    </div>
+  </section>
+  </div>
+  <div class="legend">
+    <span><i class="text"></i>Extra text</span>
+    <span><i class="order"></i>Tool call out of order</span>
+    <span><i class="extra"></i>Extra tool call</span>
+    <span><i class="missing"></i>Missing output</span>
+  </div>
+</section>
+</html>
