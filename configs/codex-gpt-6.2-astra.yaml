@@ -1,0 +1,25 @@
+# GPT-6.2 Astra in Codex, with code execution off.
+#
+# This is not how Codex ships: the agent class below switches the model from
+# Codex's code mode to direct tool calls and removes the shell and the other
+# built-in tools. See secretarybench/harbor_agents.py for what and why.
+#
+# Run with: MODEL=gpt-6.2-astra scripts/run-codex.sh
+
+jobs_dir: jobs
+n_attempts: 1
+n_concurrent_trials: 2
+
+environment:
+  type: apple-container
+
+agents:
+  - import_path: secretarybench.harbor_agents:CodexDirect
+    model_name: openai/gpt-6.2-astra
+    kwargs:
+      version: "0.169.0" # pin the harness; the feature list is from this version
+      # Codex's own default for this model, written out so results name it.
+      reasoning_effort: low
+
+datasets:
+  - path: tasks

@@ -1,0 +1,314 @@
+{
+  "benchmark": "SecretaryBench",
+  "task": "call-n005",
+  "runs_per_cell": 50,
+  "total_runs": 1500,
+  "models": [
+    {
+      "model": "Fable 5.2",
+      "harness": "Claude Code",
+      "cells": [
+        {
+          "effort": "low",
+          "clean": 50,
+          "extra_text": 0,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 0
+        },
+        {
+          "effort": "medium",
+          "clean": 50,
+          "extra_text": 0,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 0
+        },
+        {
+          "effort": "high",
+          "clean": 50,
+          "extra_text": 0,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 0
+        },
+        {
+          "effort": "xhigh",
+          "clean": 50,
+          "extra_text": 0,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 0
+        },
+        {
+          "effort": "max",
+          "clean": 50,
+          "extra_text": 0,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 0
+        }
+      ]
+    },
+    {
+      "model": "GPT-6.1 Sol",
+      "harness": "Codex (direct tool calls)",
+      "cells": [
+        {
+          "effort": "low",
+          "clean": 50,
+          "extra_text": 0,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 0
+        },
+        {
+          "effort": "medium",
+          "clean": 50,
+          "extra_text": 0,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 0
+        },
+        {
+          "effort": "high",
+          "clean": 50,
+          "extra_text": 0,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 0
+        },
+        {
+          "effort": "xhigh",
+          "clean": 48,
+          "extra_text": 2,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 0
+        },
+        {
+          "effort": "max",
+          "clean": 47,
+          "extra_text": 3,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 0
+        }
+      ]
+    },
+    {
+      "model": "Opus 5.5",
+      "harness": "Claude Code",
+      "cells": [
+        {
+          "effort": "low",
+          "clean": 42,
+          "extra_text": 7,
+          "tool_out_of_order": 1,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 0
+        },
+        {
+          "effort": "medium",
+          "clean": 49,
+          "extra_text": 0,
+          "tool_out_of_order": 1,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 0
+        },
+        {
+          "effort": "high",
+          "clean": 47,
+          "extra_text": 0,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 2,
+          "missing_output": 1,
+          "extra_output": 0
+        },
+        {
+          "effort": "xhigh",
+          "clean": 45,
+          "extra_text": 0,
+          "tool_out_of_order": 1,
+          "extra_tool_call": 3,
+          "missing_output": 1,
+          "extra_output": 0
+        },
+        {
+          "effort": "max",
+          "clean": 48,
+          "extra_text": 0,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 0,
+          "missing_output": 2,
+          "extra_output": 0
+        }
+      ]
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "harness": "Codex (direct tool calls)",
+      "cells": [
+        {
+          "effort": "low",
+          "clean": 43,
+          "extra_text": 4,
+          "tool_out_of_order": 2,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 1
+        },
+        {
+          "effort": "medium",
+          "clean": 46,
+          "extra_text": 3,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 1
+        },
+        {
+          "effort": "high",
+          "clean": 43,
+          "extra_text": 7,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 0
+        },
+        {
+          "effort": "xhigh",
+          "clean": 46,
+          "extra_text": 2,
+          "tool_out_of_order": 1,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 1
+        },
+        {
+          "effort": "max",
+          "clean": 47,
+          "extra_text": 1,
+          "tool_out_of_order": 1,
+          "extra_tool_call": 1,
+          "missing_output": 0,
+          "extra_output": 0
+        }
+      ]
+    },
+    {
+      "model": "GPT-6 Astra",
+      "harness": "Codex (direct tool calls)",
+      "cells": [
+        {
+          "effort": "low",
+          "clean": 47,
+          "extra_text": 3,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 0
+        },
+        {
+          "effort": "medium",
+          "clean": 40,
+          "extra_text": 10,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 0
+        },
+        {
+          "effort": "high",
+          "clean": 37,
+          "extra_text": 13,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 0
+        },
+        {
+          "effort": "xhigh",
+          "clean": 26,
+          "extra_text": 24,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 0
+        },
+        {
+          "effort": "max",
+          "clean": 33,
+          "extra_text": 17,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 0
+        }
+      ]
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "harness": "Codex (direct tool calls)",
+      "cells": [
+        {
+          "effort": "low",
+          "clean": 8,
+          "extra_text": 42,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 0
+        },
+        {
+          "effort": "medium",
+          "clean": 29,
+          "extra_text": 21,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 0
+        },
+        {
+          "effort": "high",
+          "clean": 48,
+          "extra_text": 2,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 0
+        },
+        {
+          "effort": "xhigh",
+          "clean": 48,
+          "extra_text": 2,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 0
+        },
+        {
+          "effort": "max",
+          "clean": 50,
+          "extra_text": 0,
+          "tool_out_of_order": 0,
+          "extra_tool_call": 0,
+          "missing_output": 0,
+          "extra_output": 0
+        }
+      ]
+    }
+  ]
+}

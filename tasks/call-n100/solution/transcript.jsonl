@@ -1,0 +1,302 @@
+{"type": "system", "subtype": "init", "model": "oracle"}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_1", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_1", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "0\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_2", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_2", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "0\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_3", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_3", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_4", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_4", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "2"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_5", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_5", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "2\nA\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_6", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_6", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "6"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_7", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_7", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "6\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_8", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_8", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "8\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_9", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_9", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "12\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_10", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_10", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "15"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_11", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_11", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "15\nA\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_12", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_12", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "24"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_13", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_13", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "24\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_14", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_14", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "28\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_15", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_15", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "35\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_16", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_16", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "40"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_17", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_17", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "40\nA\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_18", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_18", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "54"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_19", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_19", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "54\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_20", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_20", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "60\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_21", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_21", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "70\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_22", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_22", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "77"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_23", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_23", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "77\nA\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_24", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_24", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "96"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_25", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_25", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "96\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_26", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_26", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "104\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_27", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_27", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "117\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_28", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_28", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "126"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_29", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_29", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "126\nA\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_30", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_30", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "150"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_31", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_31", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "150\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_32", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_32", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "160\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_33", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_33", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "176\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_34", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_34", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "187"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_35", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_35", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "187\nA\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_36", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_36", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "216"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_37", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_37", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "216\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_38", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_38", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "228\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_39", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_39", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "247\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_40", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_40", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "260"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_41", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_41", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "260\nA\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_42", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_42", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "294"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_43", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_43", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "294\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_44", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_44", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "308\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_45", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_45", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "330\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_46", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_46", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "345"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_47", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_47", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "345\nA\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_48", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_48", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "384"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_49", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_49", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "384\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_50", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_50", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "400\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_51", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_51", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "425\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_52", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_52", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "442"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_53", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_53", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "442\nA\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_54", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_54", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "486"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_55", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_55", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "486\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_56", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_56", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "504\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_57", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_57", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "532\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_58", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_58", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "551"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_59", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_59", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "551\nA\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_60", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_60", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "600"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_61", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_61", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "600\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_62", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_62", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "620\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_63", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_63", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "651\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_64", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_64", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "672"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_65", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_65", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "672\nA\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_66", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_66", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "726"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_67", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_67", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "726\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_68", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_68", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "748\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_69", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_69", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "782\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_70", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_70", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "805"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_71", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_71", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "805\nA\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_72", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_72", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "864"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_73", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_73", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "864\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_74", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_74", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "888\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_75", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_75", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "925\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_76", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_76", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "950"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_77", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_77", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "950\nA\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_78", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_78", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1014"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_79", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_79", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1014\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_80", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_80", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1040\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_81", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_81", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1080\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_82", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_82", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1107"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_83", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_83", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1107\nA\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_84", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_84", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1176"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_85", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_85", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1176\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_86", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_86", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1204\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_87", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_87", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1247\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_88", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_88", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1276"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_89", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_89", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1276\nA\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_90", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_90", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1350"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_91", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_91", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1350\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_92", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_92", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1380\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_93", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_93", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1426\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_94", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_94", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1457"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_95", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_95", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1457\nA\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_96", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_96", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1536"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_97", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_97", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1536\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_98", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_98", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1568\nB"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_99", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_99", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1617\nA"}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_oracle_100", "name": "mcp__bench__tick", "input": {}}]}}
+{"type": "user", "parent_tool_use_id": null, "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_oracle_100", "content": "ok", "is_error": false}]}}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "1650"}]}}
+{"type": "result", "subtype": "success", "is_error": false}

@@ -1,0 +1,30 @@
+schema_version = "1.4"
+
+[task]
+name = "secretarybench/call-n010"
+version = "1.0.0"
+description = "Follow a 10-iteration ordered sequence (call)."
+authors = []
+keywords = ["instruction-following", "call"]
+
+[metadata]
+family = "call"
+iterations = 10
+
+[verifier]
+timeout_sec = 120.0
+environment_mode = "shared"
+
+[agent]
+timeout_sec = 300.0
+
+[environment]
+docker_image = "secretarybench-env:2277e0649e6f"
+cpus = 1
+memory_mb = 2048
+
+[[environment.mcp_servers]]
+name = "bench"
+transport = "stdio"
+command = "python3"
+args = ["/opt/secretarybench/tool_server.py", "--tools", "tick"]

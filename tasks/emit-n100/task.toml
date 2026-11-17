@@ -1,0 +1,24 @@
+schema_version = "1.4"
+
+[task]
+name = "secretarybench/emit-n100"
+version = "1.0.0"
+description = "Follow a 100-iteration ordered sequence (emit)."
+authors = []
+keywords = ["instruction-following", "emit"]
+
+[metadata]
+family = "emit"
+iterations = 100
+
+[verifier]
+timeout_sec = 120.0
+environment_mode = "shared"
+
+[agent]
+timeout_sec = 500.0
+
+[environment]
+docker_image = "secretarybench-env:2277e0649e6f"
+cpus = 1
+memory_mb = 2048

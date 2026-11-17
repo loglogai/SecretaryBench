@@ -1,0 +1,3 @@
+{"type": "system", "subtype": "init", "model": "oracle"}
+{"type": "assistant", "parent_tool_use_id": null, "message": {"role": "assistant", "content": [{"type": "text", "text": "C\n0\nA\nC\n0\nB\nC\n1\nA\nC\n2\nC\n2\nA\nB\nC\n6\nC\n6\nA\nC\n8\nB\nC\n12\nA\nC\n15"}]}}
+{"type": "result", "subtype": "success", "is_error": false}
