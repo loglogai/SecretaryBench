@@ -55,21 +55,30 @@ On longer loops (`call-n050`–`call-n200`), Opus 5.5 at default `medium` effort
 `call-n070` (0/3) and `call-n100` (0/3), including runaway loops reaching 125, 126, and 689 tool calls before halting.
 At `xhigh`, runaways disappeared and it solved `call-n200` (3/3).
 
-### Stateful rule-stacking ladder (`algo1`–`algo8`, 16 iterations, Opus 5.5)
+### Bare-API vs. native-harness control (`call-n005`, `artifacts/algo-multi-model.json`)
 
-| Level | Rule added | `medium` | `xhigh` | `max` | `--reveal-draws` (`xhigh`) |
-|---|---|---:|---:|---:|---:|
-| `algo1` | Letters chosen by drawn number, then `count(A) × count(B)` | 3/3 | — | — | — |
-| `algo2` | Memory of previous draw; state-dependent `tick` entering total | 3/3 | — | — | — |
-| `algo3` | Mode switch: drawing `5` swaps the roles of `A` and `B` | 3/3 | — | — | — |
-| `algo4` | Deferred action: drawing `7` emits `C` two iterations later | 2/3 | 3/3 | — | — |
-| `algo5` | Hidden running accumulator with `tick` on overflow | 2/3 | 3/3 | — | — |
-| `algo6` | Feedback: `tick` depends on previous total and alters later totals | 1/3 | 2/3 | — | — |
-| `algo7` | Multiple concurrent pending timers with distinct delays | 2/3 | 0/3 | — | 1/3 |
-| `algo8` | Coupling: running-value rule reverses while `A`/`B` are swapped | 0/3 | 3/5 | 5/5 | 1/3 |
+Running `call-n005` directly against bare API endpoints (zero system prompt, single `tick` tool) separates harness
+habits from intrinsic sequence errors: **GPT-6.2 Astra** jumped from 27% preamble errors in Codex to **15/15 (100%)
+clean** (0 preambles), **GPT-6.1 Sol** hit **8/8**, and **Fable 5.2** hit **10/10**. **GPT-6.2 Sol** dropped preambles
+to 0 yet kept structural errors (**12/15** clean: 2 `tool_out_of_order`, 1 `missing_output`), while **Opus 5.5** fell
+to **0/15** (14 `tool_out_of_order`, 1 `extra_tool_call`), showing Claude Code's turn scaffolding helped Opus 5.5 keep
+ordering errors down.
 
-Revealing the drawn numbers upfront in control tasks did not fix `algo7` or `algo8` at `xhigh`, pointing to state
-coupling rather than hidden inputs. Hand-derived answer keys for levels 4, 6, 7, and 8 are checked in `tests/`.
+### Stateful rule-stacking ladder (`algo1`–`algo8` + `call-n100`, `artifacts/algo-multi-model.json`)
+
+Expanding `algo1`–`algo8` (16 iterations, `medium` effort) and `call-n100` across four models surfaces four distinct
+behavioral signatures:
+
+| Model | `algo1`–`algo8` strict exact | Preamble-stripped exact | Exact state (`calls + emits`) | `algo8` strict / state | `call-n100` (`med`) | Dominant failure mode |
+|---|---:|---:|---:|---:|---:|---|
+| Fable 5.2 | **23/24 (95.8%)** | 23/24 | 23/24 | 3/3 / 3/3 | **3/3** | Nearly solved (`23/24` at `xhigh` too) |
+| Opus 5.5 | 16/24 (66.7%) | 16/24 | 20/24 | 0/3 / 3/3 | 0/3 | Within-iteration interleaving flips on `algo8`; 689-call runaway on `n100` |
+| GPT-6.2 Astra (`n=11`) | 2/11 (18.2%) | **10/11 (90.9%)** | 10/11 | 0/1 / 1/1 | — | Opening planning sentence only (8/9 failures) |
+| GPT-6.2 Sol | 1/24 (4.2%) | 1/24 | **20/24 (83.3%)** | 0/3 / 3/3 | 2/3 | **Deferred-emission batching** (19/24 med, 18/24 xhigh: runs all calls silently, dumps all emits at end) |
+
+On Opus 5.5's original effort sweep of `algo4`–`algo8` (`xhigh` / `max`), revealing the drawn numbers upfront
+(`--reveal-draws`) did not fix `algo7` (1/3) or `algo8` (1/3 at `xhigh`), while `max` effort lifted `algo8` to 5/5.
+Hand-derived answer keys for levels 4, 6, 7, and 8 are checked in `tests/`.
 
 ## Scoring and harness isolation
 
@@ -144,7 +153,9 @@ secretarybench/
 configs/                            Per-model Harbor configs (Claude Code and Codex)
 scripts/                            run-claude-code.sh, run-codex.sh, check-codex-tools.sh, harbor-common.sh
 tasks/                              Generated Harbor tasks (emit-n*, call-n*, algo1–algo8)
-artifacts/call-n005-summary.json    1,500-run call-n005 summary across 6 models × 5 efforts
+artifacts/
+    call-n005-summary.json          1,500-run call-n005 summary across 6 models × 5 efforts
+    algo-multi-model.json           Multi-model algo1–algo8 + call-n100, bare-API control, Wilson CIs, and verbatim traces
 media/                              Charts and task card (PNG + HTML sources)
 tests/                              Spec, scorer, and hand-derived algo4/6/7/8 unit tests
 ```

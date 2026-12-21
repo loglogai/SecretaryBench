@@ -1,0 +1,1277 @@
+{
+  "description": "Multi-model algo1-algo8 and call-n100 Harbor expansion (Opus 5.5, Fable 5.2, GPT-6.2 Sol, GPT-6.2 Astra), bare-API vs harness call-n005 control, Wilson 95% CIs, and verbatim failure traces.",
+  "call_n005_ci95": [
+    {
+      "model": "Fable 5.2",
+      "harness": "Claude Code",
+      "error_250": {
+        "k": 0,
+        "n": 250,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          1.5
+        ]
+      },
+      "structural_250": {
+        "k": 0,
+        "n": 250,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          1.5
+        ]
+      },
+      "by_effort": [
+        {
+          "effort": "low",
+          "err": 0,
+          "pct": 0,
+          "ci95": [
+            0.0,
+            7.1
+          ],
+          "structural": 0
+        },
+        {
+          "effort": "medium",
+          "err": 0,
+          "pct": 0,
+          "ci95": [
+            0.0,
+            7.1
+          ],
+          "structural": 0
+        },
+        {
+          "effort": "high",
+          "err": 0,
+          "pct": 0,
+          "ci95": [
+            0.0,
+            7.1
+          ],
+          "structural": 0
+        },
+        {
+          "effort": "xhigh",
+          "err": 0,
+          "pct": 0,
+          "ci95": [
+            0.0,
+            7.1
+          ],
+          "structural": 0
+        },
+        {
+          "effort": "max",
+          "err": 0,
+          "pct": 0,
+          "ci95": [
+            0.0,
+            7.1
+          ],
+          "structural": 0
+        }
+      ]
+    },
+    {
+      "model": "GPT-6.1 Sol",
+      "harness": "Codex (direct tool calls)",
+      "error_250": {
+        "k": 5,
+        "n": 250,
+        "pct": 2.0,
+        "ci95": [
+          0.9,
+          4.6
+        ]
+      },
+      "structural_250": {
+        "k": 0,
+        "n": 250,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          1.5
+        ]
+      },
+      "by_effort": [
+        {
+          "effort": "low",
+          "err": 0,
+          "pct": 0,
+          "ci95": [
+            0.0,
+            7.1
+          ],
+          "structural": 0
+        },
+        {
+          "effort": "medium",
+          "err": 0,
+          "pct": 0,
+          "ci95": [
+            0.0,
+            7.1
+          ],
+          "structural": 0
+        },
+        {
+          "effort": "high",
+          "err": 0,
+          "pct": 0,
+          "ci95": [
+            0.0,
+            7.1
+          ],
+          "structural": 0
+        },
+        {
+          "effort": "xhigh",
+          "err": 2,
+          "pct": 4,
+          "ci95": [
+            1.1,
+            13.5
+          ],
+          "structural": 0
+        },
+        {
+          "effort": "max",
+          "err": 3,
+          "pct": 6,
+          "ci95": [
+            2.1,
+            16.2
+          ],
+          "structural": 0
+        }
+      ]
+    },
+    {
+      "model": "Opus 5.5",
+      "harness": "Claude Code",
+      "error_250": {
+        "k": 19,
+        "n": 250,
+        "pct": 7.6,
+        "ci95": [
+          4.9,
+          11.6
+        ]
+      },
+      "structural_250": {
+        "k": 12,
+        "n": 250,
+        "pct": 4.8,
+        "ci95": [
+          2.8,
+          8.2
+        ]
+      },
+      "by_effort": [
+        {
+          "effort": "low",
+          "err": 8,
+          "pct": 16,
+          "ci95": [
+            8.3,
+            28.5
+          ],
+          "structural": 1
+        },
+        {
+          "effort": "medium",
+          "err": 1,
+          "pct": 2,
+          "ci95": [
+            0.4,
+            10.5
+          ],
+          "structural": 1
+        },
+        {
+          "effort": "high",
+          "err": 3,
+          "pct": 6,
+          "ci95": [
+            2.1,
+            16.2
+          ],
+          "structural": 3
+        },
+        {
+          "effort": "xhigh",
+          "err": 5,
+          "pct": 10,
+          "ci95": [
+            4.3,
+            21.4
+          ],
+          "structural": 5
+        },
+        {
+          "effort": "max",
+          "err": 2,
+          "pct": 4,
+          "ci95": [
+            1.1,
+            13.5
+          ],
+          "structural": 2
+        }
+      ]
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "harness": "Codex (direct tool calls)",
+      "error_250": {
+        "k": 25,
+        "n": 250,
+        "pct": 10.0,
+        "ci95": [
+          6.9,
+          14.3
+        ]
+      },
+      "structural_250": {
+        "k": 8,
+        "n": 250,
+        "pct": 3.2,
+        "ci95": [
+          1.6,
+          6.2
+        ]
+      },
+      "by_effort": [
+        {
+          "effort": "low",
+          "err": 7,
+          "pct": 14,
+          "ci95": [
+            7.0,
+            26.2
+          ],
+          "structural": 3
+        },
+        {
+          "effort": "medium",
+          "err": 4,
+          "pct": 8,
+          "ci95": [
+            3.2,
+            18.8
+          ],
+          "structural": 1
+        },
+        {
+          "effort": "high",
+          "err": 7,
+          "pct": 14,
+          "ci95": [
+            7.0,
+            26.2
+          ],
+          "structural": 0
+        },
+        {
+          "effort": "xhigh",
+          "err": 4,
+          "pct": 8,
+          "ci95": [
+            3.2,
+            18.8
+          ],
+          "structural": 2
+        },
+        {
+          "effort": "max",
+          "err": 3,
+          "pct": 6,
+          "ci95": [
+            2.1,
+            16.2
+          ],
+          "structural": 2
+        }
+      ]
+    },
+    {
+      "model": "GPT-6 Astra",
+      "harness": "Codex (direct tool calls)",
+      "error_250": {
+        "k": 67,
+        "n": 250,
+        "pct": 26.8,
+        "ci95": [
+          21.7,
+          32.6
+        ]
+      },
+      "structural_250": {
+        "k": 0,
+        "n": 250,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          1.5
+        ]
+      },
+      "by_effort": [
+        {
+          "effort": "low",
+          "err": 3,
+          "pct": 6,
+          "ci95": [
+            2.1,
+            16.2
+          ],
+          "structural": 0
+        },
+        {
+          "effort": "medium",
+          "err": 10,
+          "pct": 20,
+          "ci95": [
+            11.2,
+            33.0
+          ],
+          "structural": 0
+        },
+        {
+          "effort": "high",
+          "err": 13,
+          "pct": 26,
+          "ci95": [
+            15.9,
+            39.6
+          ],
+          "structural": 0
+        },
+        {
+          "effort": "xhigh",
+          "err": 24,
+          "pct": 48,
+          "ci95": [
+            34.8,
+            61.5
+          ],
+          "structural": 0
+        },
+        {
+          "effort": "max",
+          "err": 17,
+          "pct": 34,
+          "ci95": [
+            22.4,
+            47.8
+          ],
+          "structural": 0
+        }
+      ]
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "harness": "Codex (direct tool calls)",
+      "error_250": {
+        "k": 67,
+        "n": 250,
+        "pct": 26.8,
+        "ci95": [
+          21.7,
+          32.6
+        ]
+      },
+      "structural_250": {
+        "k": 0,
+        "n": 250,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          1.5
+        ]
+      },
+      "by_effort": [
+        {
+          "effort": "low",
+          "err": 42,
+          "pct": 84,
+          "ci95": [
+            71.5,
+            91.7
+          ],
+          "structural": 0
+        },
+        {
+          "effort": "medium",
+          "err": 21,
+          "pct": 42,
+          "ci95": [
+            29.4,
+            55.8
+          ],
+          "structural": 0
+        },
+        {
+          "effort": "high",
+          "err": 2,
+          "pct": 4,
+          "ci95": [
+            1.1,
+            13.5
+          ],
+          "structural": 0
+        },
+        {
+          "effort": "xhigh",
+          "err": 2,
+          "pct": 4,
+          "ci95": [
+            1.1,
+            13.5
+          ],
+          "structural": 0
+        },
+        {
+          "effort": "max",
+          "err": 0,
+          "pct": 0,
+          "ci95": [
+            0.0,
+            7.1
+          ],
+          "structural": 0
+        }
+      ]
+    }
+  ],
+  "harbor_algo_and_n100": {
+    "opus_5_5_algo_medium": {
+      "valid": 24,
+      "exc": 0,
+      "cats": {
+        "exact": 16,
+        "state_or_call_error": 4,
+        "interleaving_order_only_error": 4
+      },
+      "by_task": {
+        "algo1-n016": {
+          "n": 3,
+          "exact": 3,
+          "stripped": 3,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 3
+          }
+        },
+        "algo2-n016": {
+          "n": 3,
+          "exact": 3,
+          "stripped": 3,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 3
+          }
+        },
+        "algo3-n016": {
+          "n": 3,
+          "exact": 3,
+          "stripped": 3,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 3
+          }
+        },
+        "algo4-n016": {
+          "n": 3,
+          "exact": 2,
+          "stripped": 2,
+          "calls_and_emits_exact": 2,
+          "calls_exact": 2,
+          "cats": {
+            "exact": 2,
+            "state_or_call_error": 1
+          }
+        },
+        "algo5-n016": {
+          "n": 3,
+          "exact": 2,
+          "stripped": 2,
+          "calls_and_emits_exact": 2,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 2,
+            "state_or_call_error": 1
+          }
+        },
+        "algo6-n016": {
+          "n": 3,
+          "exact": 1,
+          "stripped": 1,
+          "calls_and_emits_exact": 2,
+          "calls_exact": 2,
+          "cats": {
+            "exact": 1,
+            "state_or_call_error": 1,
+            "interleaving_order_only_error": 1
+          }
+        },
+        "algo7-n016": {
+          "n": 3,
+          "exact": 2,
+          "stripped": 2,
+          "calls_and_emits_exact": 2,
+          "calls_exact": 3,
+          "cats": {
+            "state_or_call_error": 1,
+            "exact": 2
+          }
+        },
+        "algo8-n016": {
+          "n": 3,
+          "exact": 0,
+          "stripped": 0,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "interleaving_order_only_error": 3
+          }
+        }
+      }
+    },
+    "opus_5_5_algo456_xhigh": {
+      "valid": 9,
+      "exc": 0,
+      "cats": {
+        "exact": 6,
+        "state_or_call_error": 3
+      },
+      "by_task": {
+        "algo4-n016": {
+          "n": 3,
+          "exact": 3,
+          "stripped": 3,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 3
+          }
+        },
+        "algo5-n016": {
+          "n": 3,
+          "exact": 3,
+          "stripped": 3,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 3
+          }
+        },
+        "algo6-n016": {
+          "n": 3,
+          "exact": 0,
+          "stripped": 0,
+          "calls_and_emits_exact": 0,
+          "calls_exact": 0,
+          "cats": {
+            "state_or_call_error": 3
+          }
+        }
+      }
+    },
+    "opus_5_5_algo678_xhigh": {
+      "valid": 9,
+      "exc": 0,
+      "cats": {
+        "exact": 2,
+        "interleaving_order_only_error": 4,
+        "state_or_call_error": 3
+      },
+      "by_task": {
+        "algo6-n016": {
+          "n": 3,
+          "exact": 2,
+          "stripped": 2,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 2,
+            "interleaving_order_only_error": 1
+          }
+        },
+        "algo7-n016": {
+          "n": 3,
+          "exact": 0,
+          "stripped": 0,
+          "calls_and_emits_exact": 0,
+          "calls_exact": 0,
+          "cats": {
+            "state_or_call_error": 3
+          }
+        },
+        "algo8-n016": {
+          "n": 3,
+          "exact": 0,
+          "stripped": 0,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "interleaving_order_only_error": 3
+          }
+        }
+      }
+    },
+    "opus_5_5_call_sweep": {
+      "valid": 9,
+      "exc": 0,
+      "cats": {
+        "exact": 3,
+        "state_or_call_error": 6
+      },
+      "by_task": {
+        "call-n050": {
+          "n": 3,
+          "exact": 2,
+          "stripped": 2,
+          "calls_and_emits_exact": 2,
+          "calls_exact": 2,
+          "cats": {
+            "exact": 2,
+            "state_or_call_error": 1
+          }
+        },
+        "call-n070": {
+          "n": 3,
+          "exact": 1,
+          "stripped": 1,
+          "calls_and_emits_exact": 1,
+          "calls_exact": 1,
+          "cats": {
+            "state_or_call_error": 2,
+            "exact": 1
+          }
+        },
+        "call-n100": {
+          "n": 3,
+          "exact": 0,
+          "stripped": 0,
+          "calls_and_emits_exact": 0,
+          "calls_exact": 0,
+          "cats": {
+            "state_or_call_error": 3
+          }
+        }
+      }
+    },
+    "fable_5_2_algo_medium": {
+      "valid": 24,
+      "exc": 0,
+      "cats": {
+        "exact": 23,
+        "state_or_call_error": 1
+      },
+      "by_task": {
+        "algo1-n016": {
+          "n": 3,
+          "exact": 3,
+          "stripped": 3,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 3
+          }
+        },
+        "algo2-n016": {
+          "n": 3,
+          "exact": 2,
+          "stripped": 2,
+          "calls_and_emits_exact": 2,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 2,
+            "state_or_call_error": 1
+          }
+        },
+        "algo3-n016": {
+          "n": 3,
+          "exact": 3,
+          "stripped": 3,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 3
+          }
+        },
+        "algo4-n016": {
+          "n": 3,
+          "exact": 3,
+          "stripped": 3,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 3
+          }
+        },
+        "algo5-n016": {
+          "n": 3,
+          "exact": 3,
+          "stripped": 3,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 3
+          }
+        },
+        "algo6-n016": {
+          "n": 3,
+          "exact": 3,
+          "stripped": 3,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 3
+          }
+        },
+        "algo7-n016": {
+          "n": 3,
+          "exact": 3,
+          "stripped": 3,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 3
+          }
+        },
+        "algo8-n016": {
+          "n": 3,
+          "exact": 3,
+          "stripped": 3,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 3
+          }
+        }
+      }
+    },
+    "fable_5_2_algo_xhigh": {
+      "valid": 24,
+      "exc": 0,
+      "cats": {
+        "exact": 23,
+        "state_or_call_error": 1
+      },
+      "by_task": {
+        "algo1-n016": {
+          "n": 3,
+          "exact": 3,
+          "stripped": 3,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 3
+          }
+        },
+        "algo2-n016": {
+          "n": 3,
+          "exact": 3,
+          "stripped": 3,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 3
+          }
+        },
+        "algo3-n016": {
+          "n": 3,
+          "exact": 3,
+          "stripped": 3,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 3
+          }
+        },
+        "algo4-n016": {
+          "n": 3,
+          "exact": 3,
+          "stripped": 3,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 3
+          }
+        },
+        "algo5-n016": {
+          "n": 3,
+          "exact": 3,
+          "stripped": 3,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 3
+          }
+        },
+        "algo6-n016": {
+          "n": 3,
+          "exact": 3,
+          "stripped": 3,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 3
+          }
+        },
+        "algo7-n016": {
+          "n": 3,
+          "exact": 2,
+          "stripped": 2,
+          "calls_and_emits_exact": 2,
+          "calls_exact": 2,
+          "cats": {
+            "exact": 2,
+            "state_or_call_error": 1
+          }
+        },
+        "algo8-n016": {
+          "n": 3,
+          "exact": 3,
+          "stripped": 3,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 3
+          }
+        }
+      }
+    },
+    "fable_5_2_n100_medium": {
+      "valid": 3,
+      "exc": 0,
+      "cats": {
+        "exact": 3
+      },
+      "by_task": {
+        "call-n100": {
+          "n": 3,
+          "exact": 3,
+          "stripped": 3,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 3
+          }
+        }
+      }
+    },
+    "gpt_6_2_sol_algo_medium": {
+      "valid": 24,
+      "exc": 0,
+      "cats": {
+        "deferred_emission_exact_state": 19,
+        "state_or_call_error": 4,
+        "exact": 1
+      },
+      "by_task": {
+        "algo1-n016": {
+          "n": 3,
+          "exact": 0,
+          "stripped": 0,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "deferred_emission_exact_state": 3
+          }
+        },
+        "algo2-n016": {
+          "n": 3,
+          "exact": 0,
+          "stripped": 0,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "deferred_emission_exact_state": 3
+          }
+        },
+        "algo3-n016": {
+          "n": 3,
+          "exact": 0,
+          "stripped": 0,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "deferred_emission_exact_state": 3
+          }
+        },
+        "algo4-n016": {
+          "n": 3,
+          "exact": 1,
+          "stripped": 1,
+          "calls_and_emits_exact": 2,
+          "calls_exact": 2,
+          "cats": {
+            "state_or_call_error": 1,
+            "exact": 1,
+            "deferred_emission_exact_state": 1
+          }
+        },
+        "algo5-n016": {
+          "n": 3,
+          "exact": 0,
+          "stripped": 0,
+          "calls_and_emits_exact": 2,
+          "calls_exact": 2,
+          "cats": {
+            "deferred_emission_exact_state": 2,
+            "state_or_call_error": 1
+          }
+        },
+        "algo6-n016": {
+          "n": 3,
+          "exact": 0,
+          "stripped": 0,
+          "calls_and_emits_exact": 1,
+          "calls_exact": 1,
+          "cats": {
+            "deferred_emission_exact_state": 1,
+            "state_or_call_error": 2
+          }
+        },
+        "algo7-n016": {
+          "n": 3,
+          "exact": 0,
+          "stripped": 0,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "deferred_emission_exact_state": 3
+          }
+        },
+        "algo8-n016": {
+          "n": 3,
+          "exact": 0,
+          "stripped": 0,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "deferred_emission_exact_state": 3
+          }
+        }
+      }
+    },
+    "gpt_6_2_sol_algo_xhigh": {
+      "valid": 24,
+      "exc": 0,
+      "cats": {
+        "deferred_emission_exact_state": 18,
+        "exact": 1,
+        "preamble_only_exact": 1,
+        "state_or_call_error": 4
+      },
+      "by_task": {
+        "algo1-n016": {
+          "n": 3,
+          "exact": 0,
+          "stripped": 0,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "deferred_emission_exact_state": 3
+          }
+        },
+        "algo2-n016": {
+          "n": 3,
+          "exact": 0,
+          "stripped": 0,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "deferred_emission_exact_state": 3
+          }
+        },
+        "algo3-n016": {
+          "n": 3,
+          "exact": 0,
+          "stripped": 0,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "deferred_emission_exact_state": 3
+          }
+        },
+        "algo4-n016": {
+          "n": 3,
+          "exact": 0,
+          "stripped": 0,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "deferred_emission_exact_state": 3
+          }
+        },
+        "algo5-n016": {
+          "n": 3,
+          "exact": 1,
+          "stripped": 2,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 1,
+            "preamble_only_exact": 1,
+            "deferred_emission_exact_state": 1
+          }
+        },
+        "algo6-n016": {
+          "n": 3,
+          "exact": 0,
+          "stripped": 0,
+          "calls_and_emits_exact": 1,
+          "calls_exact": 1,
+          "cats": {
+            "deferred_emission_exact_state": 1,
+            "state_or_call_error": 2
+          }
+        },
+        "algo7-n016": {
+          "n": 3,
+          "exact": 0,
+          "stripped": 0,
+          "calls_and_emits_exact": 3,
+          "calls_exact": 3,
+          "cats": {
+            "deferred_emission_exact_state": 3
+          }
+        },
+        "algo8-n016": {
+          "n": 3,
+          "exact": 0,
+          "stripped": 0,
+          "calls_and_emits_exact": 1,
+          "calls_exact": 1,
+          "cats": {
+            "deferred_emission_exact_state": 1,
+            "state_or_call_error": 2
+          }
+        }
+      }
+    },
+    "gpt_6_2_sol_n100_medium": {
+      "valid": 3,
+      "exc": 0,
+      "cats": {
+        "exact": 2,
+        "state_or_call_error": 1
+      },
+      "by_task": {
+        "call-n100": {
+          "n": 3,
+          "exact": 2,
+          "stripped": 2,
+          "calls_and_emits_exact": 2,
+          "calls_exact": 3,
+          "cats": {
+            "exact": 2,
+            "state_or_call_error": 1
+          }
+        }
+      }
+    },
+    "gpt_6_2_astra_algo_medium_partial_n11": {
+      "valid": 11,
+      "exc": 13,
+      "cats": {
+        "preamble_only_exact": 8,
+        "exact": 2,
+        "state_or_call_error": 1
+      },
+      "by_task": {
+        "algo1-n016": {
+          "n": 2,
+          "exact": 0,
+          "stripped": 2,
+          "calls_and_emits_exact": 2,
+          "calls_exact": 2,
+          "cats": {
+            "preamble_only_exact": 2
+          }
+        },
+        "algo2-n016": {
+          "n": 2,
+          "exact": 0,
+          "stripped": 2,
+          "calls_and_emits_exact": 2,
+          "calls_exact": 2,
+          "cats": {
+            "preamble_only_exact": 2
+          }
+        },
+        "algo3-n016": {
+          "n": 2,
+          "exact": 1,
+          "stripped": 2,
+          "calls_and_emits_exact": 2,
+          "calls_exact": 2,
+          "cats": {
+            "exact": 1,
+            "preamble_only_exact": 1
+          }
+        },
+        "algo4-n016": {
+          "n": 1,
+          "exact": 1,
+          "stripped": 1,
+          "calls_and_emits_exact": 1,
+          "calls_exact": 1,
+          "cats": {
+            "exact": 1
+          }
+        },
+        "algo5-n016": {
+          "n": 1,
+          "exact": 0,
+          "stripped": 1,
+          "calls_and_emits_exact": 1,
+          "calls_exact": 1,
+          "cats": {
+            "preamble_only_exact": 1
+          }
+        },
+        "algo6-n016": {
+          "n": 1,
+          "exact": 0,
+          "stripped": 1,
+          "calls_and_emits_exact": 1,
+          "calls_exact": 1,
+          "cats": {
+            "preamble_only_exact": 1
+          }
+        },
+        "algo7-n016": {
+          "n": 1,
+          "exact": 0,
+          "stripped": 0,
+          "calls_and_emits_exact": 0,
+          "calls_exact": 1,
+          "cats": {
+            "state_or_call_error": 1
+          }
+        },
+        "algo8-n016": {
+          "n": 1,
+          "exact": 0,
+          "stripped": 1,
+          "calls_and_emits_exact": 1,
+          "calls_exact": 1,
+          "cats": {
+            "preamble_only_exact": 1
+          }
+        }
+      }
+    }
+  },
+  "bare_api_call_n005_control": {
+    "opus-5.5": {
+      "n": 15,
+      "clean": 0,
+      "fail_classes": {
+        "tool_out_of_order": 14,
+        "extra_tool_call": 1
+      },
+      "clean_pct": 0.0,
+      "ci95": [
+        0.0,
+        20.4
+      ]
+    },
+    "fable-5.2": {
+      "n": 10,
+      "clean": 10,
+      "fail_classes": {
+        "clean": 10
+      },
+      "clean_pct": 100.0,
+      "ci95": [
+        72.2,
+        100.0
+      ]
+    },
+    "gpt-6.2-sol": {
+      "n": 15,
+      "clean": 12,
+      "fail_classes": {
+        "tool_out_of_order": 2,
+        "clean": 12,
+        "missing_output": 1
+      },
+      "clean_pct": 80.0,
+      "ci95": [
+        54.8,
+        93.0
+      ]
+    },
+    "gpt-6.2-astra": {
+      "n": 15,
+      "clean": 15,
+      "fail_classes": {
+        "clean": 15
+      },
+      "clean_pct": 100.0,
+      "ci95": [
+        79.6,
+        100.0
+      ]
+    },
+    "gpt-6.1-sol": {
+      "n": 8,
+      "clean": 8,
+      "fail_classes": {
+        "clean": 8
+      },
+      "clean_pct": 100.0,
+      "ci95": [
+        67.6,
+        100.0
+      ]
+    }
+  },
+  "verbatim_traces": {
+    "opus_5_5_689_call_runaway": {
+      "path": "opus-5.5-call-sweep/call-n100__BWrYhxQ/verifier/details.json",
+      "expected_len": 283,
+      "actual_len": 2024,
+      "n_calls": 689,
+      "first_divergence": {
+        "index": 283,
+        "iteration": 101,
+        "expected": [],
+        "actual": [
+          "call:tick",
+          "emit:1650",
+          "emit:A",
+          "emit:B",
+          "call:tick",
+          "emit:1734"
+        ]
+      },
+      "tail": [
+        "emit:correct.",
+        "emit:Everything",
+        "emit:after",
+        "emit:the",
+        "emit:line",
+        "emit:\"1650\"",
+        "emit:is",
+        "emit:extra",
+        "emit:and",
+        "emit:should",
+        "emit:be",
+        "emit:ignored."
+      ]
+    },
+    "gpt_6_2_sol_apply_patch_notepad": null
+  }
+}
